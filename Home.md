@@ -6,3 +6,6 @@
 <img width="700" alt="image" src="https://user-images.githubusercontent.com/47868032/180457984-884172bd-c27f-478f-b338-a9c990384885.png">
 
 `Follow-up:` คุณช่วยคิดอัลกอริทึมที่ใช้เวลาน้อยกว่า O(n2) ได้ไหม
+
+<img width="1000" alt="image" src="https://user-images.githubusercontent.com/47868032/180458692-212e5d1f-e337-48b1-bf6f-96a6116e1f5d.png">
+
