@@ -12,7 +12,7 @@
 <img width="1000" alt="image" src="https://user-images.githubusercontent.com/47868032/180458692-212e5d1f-e337-48b1-bf6f-96a6116e1f5d.png">
 
 ***
-# 2. Add Two Numbers
+# 2. Add Two Numbers [ยังไม่เข้าในเรื่อง lisy]
 `Medium`
 
 คุณจะได้รับlinked lists ที่`ไม่ว่างเปล่า`สองรายการซึ่งแสดงถึงจำนวนเต็มที่ไม่ติดลบสองตัว ตัวเลขจะถูกจัดเก็บใน`ลำดับที่กลับกัน` และแต่ละโหนดมีตัวเลขหลักเดียว เพิ่มตัวเลขสองตัวและส่งคืนผลรวมเป็น linked lists
@@ -22,6 +22,19 @@
 <img width="1000" alt="image" src="https://user-images.githubusercontent.com/47868032/180595498-65a73c45-dad9-4d6a-abd3-e6650c20fc65.png">
 <img width="1000" alt="image" src="https://user-images.githubusercontent.com/47868032/180595502-d6ca9d96-869b-4426-a9c1-34ba12a50fbe.png">
 <img width="1000" alt="image" src="https://user-images.githubusercontent.com/47868032/180595641-189ecfe9-ba96-4fe2-ab40-05e819211d7c.png">
+<img width="1000" alt="image" src="https://user-images.githubusercontent.com/47868032/180595965-44179dc7-a0e1-4180-99b0-74810ec529cd.png">
+
+***
+# 3. Longest Substring Without Repeating Characters
+`[Medium]`
+
+กำหนดสตริง s ให้ค้นหาความยาวของ`สตริงย่อยที่ยาวที่สุด`โดยไม่ใช้อักขระซ้ำ
+<img width="1000" alt="image" src="https://user-images.githubusercontent.com/47868032/180596203-81b992e7-6fbe-429e-a999-27f91e0d5da2.png">
+<img width="1000" alt="image" src="https://user-images.githubusercontent.com/47868032/180596239-1eb3fb9c-bd55-4bad-a6d4-4a2c26e6a1a9.png">
+<img width="1000" alt="image" src="https://user-images.githubusercontent.com/47868032/180596361-1652a527-ef35-4f55-a1fd-f7a530f7b33a.png">
+
+
+
 
 
 
