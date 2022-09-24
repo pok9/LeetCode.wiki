@@ -38,6 +38,10 @@
 `[Hard]`
 
 กำหนดอาร์เรย์ที่จัดเรียงสองตัว nums1 และ nums2 ของขนาด m และ n ตามลำดับ ให้คืนค่ามัธยฐานของอาร์เรย์ที่เรียงลำดับทั้งสอง
+<img width="1000" alt="image" src="https://user-images.githubusercontent.com/47868032/192079171-1f691dd1-a0ab-4d55-b5dc-760d73c4b5b9.png">
+<img width="1000" alt="image" src="https://user-images.githubusercontent.com/47868032/192079209-187ce395-3589-4229-8f73-2ebe96240c4f.png">
+
+
 
 
 
