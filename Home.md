@@ -33,10 +33,11 @@
 <img width="1000" alt="image" src="https://user-images.githubusercontent.com/47868032/180596239-1eb3fb9c-bd55-4bad-a6d4-4a2c26e6a1a9.png">
 <img width="1000" alt="image" src="https://user-images.githubusercontent.com/47868032/180596361-1652a527-ef35-4f55-a1fd-f7a530f7b33a.png">
 
+***
+# 4. Median of Two Sorted Arrays
+`[Hard]`
 
-
-
-
+กำหนดอาร์เรย์ที่จัดเรียงสองตัว nums1 และ nums2 ของขนาด m และ n ตามลำดับ ให้คืนค่ามัธยฐานของอาร์เรย์ที่เรียงลำดับทั้งสอง
 
 
 
